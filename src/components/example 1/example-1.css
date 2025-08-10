@@ -1,0 +1,53 @@
+.example1-container {
+  padding: 20px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.example1-title {
+  color: #333;
+  text-align: center;
+}
+
+.example1-description {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.example1-description-text {
+  margin: 0 0 15px 0;
+  color: #666;
+}
+
+.example1-input-container {
+  border: 2px solid rgb(72, 176, 214);
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.example1-input-title {
+  margin: 0 0 15px 0;
+  color: #007bff;
+}
+
+.example1-input-wrapper {
+  margin: 10px 0;
+}
+
+.example1-input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.example1-shared-value {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  font-size: 14px;
+}

@@ -1,0 +1,45 @@
+.example3-container {
+  padding: 20px;
+  margin: 0 auto;
+}
+
+.example3-description {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.toggle-buttons-container {
+  margin-bottom: 20px;
+}
+
+.toggle-button {
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #2196f3;
+}
+
+.toggle-button.active {
+  background-color: #4caf50;
+}
+
+.child-component {
+  border: 2px solid #2196f3;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 8px 0;
+  background-color: #e3f2fd;
+}
+
+.child-component h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.child-component p {
+  margin: 0;
+  line-height: 1.5;
+}
